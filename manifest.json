@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
-	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"id": "bible-study",
+	"name": "Bible Study",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Turn Obsidian into a Bible study environment. Every verse is a node. Your notes, cross-references, commentaries, and similar verses — all connected.",
+	"author": "Nathan Hulet",
+	"authorUrl": "https://github.com/nathanhulet",
 	"isDesktopOnly": false
 }
